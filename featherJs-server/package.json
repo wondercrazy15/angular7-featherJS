@@ -21,8 +21,8 @@
   "scripts": {
     "test": "npm run eslint && NODE_ENV= npm run jest",
     "eslint": "eslint src/. test/. --config .eslintrc.json",
-    "dev": "nodemon src/",
-    "start": "node src/",
+    "dev": "node init && nodemon src/",
+    "start": "node init && node src/",
     "jest": "jest"
   },
   "dependencies": {
